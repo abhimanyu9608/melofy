@@ -69,13 +69,11 @@
 
 | Home | Now Playing | Search |
 |------|-------------|--------|
-| ![Home](screenshots/home.png) | ![Now Playing](screenshots/now_playing.png) | ![Search](screenshots/search.png) |
+| <img src="screenshots/home.png" width="220"/> | <img src="screenshots/now_playing.png" width="220"/> | <img src="screenshots/search.png" width="220"/> |
 
-| Artist Profile | Queue | Car Mode |
-|----------------|-------|----------|
-| ![Artist](screenshots/artist.png) | ![Queue](screenshots/queue.png) | ![Car Mode](screenshots/car_mode.png) |
-
-> To add screenshots: place PNG files in a `screenshots/` folder and the table above will render them.
+| Library | Profile | Genre Rows |
+|---------|---------|------------|
+| <img src="screenshots/library.png" width="220"/> | <img src="screenshots/profile.png" width="220"/> | <img src="screenshots/home_genres.png" width="220"/> |
 
 ---
 
@@ -119,25 +117,6 @@ APK output path:
 ```
 app/build/outputs/apk/debug/app-debug.apk
 ```
-
----
-
-## 📡 Audius API
-
-Melofy uses the **Audius Discovery API** — free, open, and decentralized. No API key required.
-
-Key endpoints:
-| Endpoint | Purpose |
-|----------|---------|
-| `GET /v1/tracks/trending` | Trending tracks (genre + time filter) |
-| `GET /v1/tracks/trending/underground` | Underground trending |
-| `GET /v1/tracks/search` | Track keyword search |
-| `GET /v1/tracks/{id}/comments` | Track comments |
-| `GET /v1/tracks/{id}/stream` | Audio stream URL |
-| `GET /v1/playlists/trending` | Trending playlists |
-| `GET /v1/playlists/search` | Album / playlist search |
-| `GET /v1/users/search` | Artist search |
-| `GET /v1/users/{id}/tracks` | Artist's tracks |
 
 ---
 
